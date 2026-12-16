@@ -1,8 +1,8 @@
 {
   "tgp_version": 1,
-  "serial": 119,
-  "issued_at": "2026-12-16T00:39:15Z",
-  "expires_at": "2026-12-30T00:39:15Z",
+  "serial": 120,
+  "issued_at": "2026-12-16T15:34:47Z",
+  "expires_at": "2026-12-30T15:34:47Z",
   "moved_to": null,
   "mirrors": [
     "https://momzv2022-ctrl.github.io/unified-torrent-search-interface/feed.json"
