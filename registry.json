@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-09-12T04:14:36Z",
-  "plugin_repo_ref": "6ad16c1180caef498807e63a8c057e46a77626d0",
+  "generated_at": "2026-12-19T09:55:38Z",
+  "plugin_repo_ref": "fb0812976581f76c869b8b8b7d9c72ab57001778",
   "runtime": {
     "repo": "qbittorrent/qBittorrent",
-    "ref": "3c4409d1a204a8b7d878727a538a8f4c5ae292f1",
-    "base_url": "https://raw.githubusercontent.com/qbittorrent/qBittorrent/3c4409d1a204a8b7d878727a538a8f4c5ae292f1/src/searchengine/nova3",
+    "ref": "0d3d2406d2cedda664ecee763cabba4b768ac8ca",
+    "base_url": "https://raw.githubusercontent.com/qbittorrent/qBittorrent/0d3d2406d2cedda664ecee763cabba4b768ac8ca/src/searchengine/nova3",
     "files": {
-      "helpers.py": "a0f72007139d53d751cb5080d9223a2028e58e681e25d4b33674f71d3b10a53c",
-      "novaprinter.py": "edab674061496d5a787ac8aa8a858cf40c3f2dbebf5ce041467a683833eefece",
-      "nova2.py": "c34fceb2f59d04ac15403bc6fef731acb4b6b422ebc1804322ada7680791c209",
-      "socks.py": "80af424d5bf0271e23f27328e34909a28d2fbdc01f1575da6c02ade64bbd3002",
-      "nova2dl.py": "e768b069bec74d82c8ab496fe8143ac76411a82e9953dd2929ae4414bd0fc89d"
+      "nova2.py": "1efc8c9d24342463225cd6dec1ffd05d6739ac8dd1a787a9c58e7e80d98cbb49",
+      "nova2dl.py": "0b3165c181792e7e160d996eceeea65264970325d9749e8ed405670fc26ae293",
+      "helpers.py": "bd438096c1f3d0ad404cda442c9f7d2646adae14c98a937885c3c1fb5237f856",
+      "novaprinter.py": "e503109129b9bbe3efaab67e6196602c977f2a9bf824cc914e7f753f8dfc5636",
+      "socks.py": "80af424d5bf0271e23f27328e34909a28d2fbdc01f1575da6c02ade64bbd3002"
     }
   },
   "plugins": [
@@ -18,12 +18,12 @@
       "id": "academictorrents",
       "url": "https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/academictorrents.py",
       "source": "wiki",
-      "site": "Academic Torrents",
+      "site": "🌐 Academic Torrents",
       "site_url": "https://academictorrents.com/",
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.2",
-      "last_update": "2023-03-19",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -44,7 +44,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.8.5 **READ REPOSITORY NOTES**"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5 **READ REPOSITORY NOTES**"
     },
     {
       "id": "acgrip",
@@ -55,7 +55,7 @@
       "author": "nishizhen",
       "repo": "https://github.com/nishizhen/qBit-search-plugins",
       "version": "2.1",
-      "last_update": "2026-08-04",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -76,7 +76,160 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.10+"
+      "notes": "✔️ qbt 5.0.x / Python 3.10+"
+    },
+    {
+      "id": "aio",
+      "url": "https://raw.githubusercontent.com/OAI-Author/AiO/main/aio.py",
+      "source": "wiki",
+      "site": "!AiO!",
+      "site_url": "https://dht.pp.ua",
+      "author": "OAI-Author",
+      "repo": "https://github.com/OAI-Author/AiO",
+      "version": "1.1.0",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": true,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "4329b126cec62a7c6856ee14a68f751703ed5f8b7de71946f56b0dd99cee913f",
+      "hosts": [
+        "aio-worker2.workacc2026-oai.workers.dev",
+        "dht.pp.ua"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": false,
+      "notes": "✔️ qbt 5.0+ / Python 3.9+ | static scan: [deny] denied-call:303 compile; [deny] denied-call:501 compile; [deny] denied-call:790 exec; [deny] denied-call:790 compile"
+    },
+    {
+      "id": "aio_free",
+      "url": "https://raw.githubusercontent.com/OAI-Author/AiO-Free/main/aio_free.py",
+      "source": "wiki",
+      "site": "!AiO!-Free",
+      "site_url": "https://github.com/OAI-Author/AiO-Free",
+      "author": "OAI-Author",
+      "repo": "https://github.com/OAI-Author/AiO-Free",
+      "version": "1.0.0",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": false,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "f3fa6f38451fbd2fbe730ff6dd9c52434269f155daba13d1adc061abd22857c5",
+      "hosts": [
+        "16mag.net",
+        "academictorrents.com",
+        "anibt.net",
+        "anilibria.top",
+        "animetosho.org",
+        "apachetorrents.com",
+        "apibay.org",
+        "archive.org",
+        "audiobookbay.lu",
+        "bangumi.moe",
+        "bigfangroup.org",
+        "bitsearch.eu",
+        "byrutgame.org",
+        "clmclm.com",
+        "crackingpatching.com",
+        "dht.pp.ua",
+        "e-hentai.org",
+        "ebb.la",
+        "filemood.com",
+        "info.placeholder",
+        "kick4ss.com",
+        "knaben.org",
+        "linuxtracker.org",
+        "magnet.home.kg",
+        "megapeer.vip",
+        "movies-api.accel.li",
+        "mylink.cloud",
+        "myporn.club",
+        "nekobt.to",
+        "nipponsei.minglong.org",
+        "nnmclub.to",
+        "nyaa.si",
+        "open.stealth.si",
+        "pandacd.io",
+        "pc-torrents.games",
+        "piratebay.live",
+        "piratebay.party",
+        "piratebayproxy.live",
+        "plugintorrent.com",
+        "pornotorrent.com.br",
+        "redestorrents.com",
+        "rintor.net",
+        "rutor.info",
+        "shanaproject.com",
+        "share.dmhy.org",
+        "sktorrent.eu",
+        "snowfl.com",
+        "sosulki.bosk.cc",
+        "subsplease.org",
+        "sukebei.nyaa.si",
+        "thehiddenbay.com",
+        "thepiratebay.org",
+        "thepiratebay.zone",
+        "thepiratebay10.info",
+        "therarbg.to",
+        "tokyo-tosho.net",
+        "torrent.by",
+        "torrentdownloads.pro",
+        "torrentgalaxy.info",
+        "torrentgalaxy.online",
+        "torrentkitty.cam",
+        "torrentsome276.com",
+        "torrenttip254.top",
+        "tpb.party",
+        "tracker.coppersurfer.tk",
+        "tracker.dler.org",
+        "tracker.opentrackr.org",
+        "tracker.torrent.eu.org",
+        "u3c3.com",
+        "vstorrent.org",
+        "vsttorrentz.net",
+        "www.anirena.com",
+        "www.blueroms.ws",
+        "www.darkfox.ws",
+        "www.elitetorrent.wf",
+        "www.limetorrents.fun",
+        "www.limetorrents.lol",
+        "www.magnetdownload.com",
+        "www.mixtapetorrent.com",
+        "www.tokyotosho.se",
+        "www.torrentdownload.info",
+        "www.torrentmac.net",
+        "www7.torrent9.to",
+        "xxxclub.cc",
+        "xxxclub.to",
+        "xxxtor.com",
+        "yts.bz",
+        "yts.gg",
+        "zamunda.life"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": false,
+      "notes": "✔️ qbt 5.0+ / Python 3.9+ | static scan: [deny] denied-import:14 socket"
     },
     {
       "id": "ali213",
@@ -87,7 +240,7 @@
       "author": "hannsen",
       "repo": "https://github.com/hannsen/qbittorrent_search_plugins/",
       "version": "1.00",
-      "last_update": "2017-12-25",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "warn",
       "private": false,
@@ -110,18 +263,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.1.x / Python 3.5.0 ❗ qbt 4.3.0.1 / Python 3.9"
+      "notes": "✔️ qbt 4.1.x / Python 3.5.0 ❗ qbt 4.3.0.1 / Python 3.9"
     },
     {
       "id": "anidex",
       "url": "https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/anidex.py",
       "source": "wiki",
-      "site": "anidex.info",
+      "site": "🌐 anidex.info",
       "site_url": "https://anidex.info/",
       "author": "Ni Ndogo",
       "repo": "https://github.com/nindogo",
       "version": "0.02",
-      "last_update": "2019-07-06",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -142,18 +295,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.1.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.1.x / Python 3.5.0"
     },
     {
       "id": "animetosho",
       "url": "https://raw.githubusercontent.com/AlaaBrahim/qBitTorrent-animetosho-search-plugin/main/animetosho.py",
       "source": "wiki",
-      "site": "animetosho.org",
+      "site": "Anime Tosho",
       "site_url": "https://animetosho.org",
       "author": "AlaaBrahim",
       "repo": "https://github.com/AlaaBrahim",
       "version": "1.1.0",
-      "last_update": "2024-11-14",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -175,18 +328,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.x / Python 3.x.x"
+      "notes": "✔️ qbt 4.5.x / Python 3.x.x"
     },
     {
       "id": "apachetorrent",
       "url": "https://gist.githubusercontent.com/bebetoh/3bb49cdf2b3718937b5446db1e4a4915/raw/1819e3ed75faa0da1571173a677081dc107054aa/apachetorrent.py",
       "source": "wiki",
-      "site": "Apache Torrent",
+      "site": "🌐 Apache Torrent",
       "site_url": "https://apachetorrent.com",
       "author": "bebetoh",
       "repo": "https://github.com/bebetoh",
       "version": "1.0.0",
-      "last_update": "2026-04-05",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -207,7 +360,7 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 5.1.x / Python 3.11.x"
+      "notes": "✔️ qbt 5.1.x / Python 3.11.x"
     },
     {
       "id": "audiobookbay",
@@ -218,7 +371,7 @@
       "author": "nKlido",
       "repo": "https://github.com/nklido/qBittorrent_search_engines",
       "version": "0.4",
-      "last_update": "2025-02-22",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -241,7 +394,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.12.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.12.x"
     },
     {
       "id": "bakabt",
@@ -252,7 +405,7 @@
       "author": "Made Of Magic And Wires",
       "repo": "https://github.com/MadeOfMagicAndWires/qBit-plugins",
       "version": "1.30",
-      "last_update": "2017-04-13",
+      "last_update": "",
       "license": "none",
       "wiki_status": "ok",
       "private": true,
@@ -273,18 +426,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.3.x / Python 3.9.x"
     },
     {
-      "id": "bitporn",
-      "url": "https://raw.githubusercontent.com/PumpkinPounder/Random-Useful/main/bitporn.py",
+      "id": "beyondhd",
+      "url": "https://raw.githubusercontent.com/swannie-eire/BeyondHD-Qbittorrent-plugin/main/beyondhd.py",
       "source": "wiki",
-      "site": "BitPorn",
-      "site_url": "https://bitporn.eu/",
-      "author": "PumpkinPounder",
-      "repo": "https://github.com/PumpkinPounder/Random-Useful",
-      "version": "1.00",
-      "last_update": "2026-08-23",
+      "site": "Beyond-HD",
+      "site_url": "https://beyond-hd.me/",
+      "author": "swannie-eire",
+      "repo": "https://github.com/swannie-eire/BeyondHD-Qbittorrent-plugin",
+      "version": "1.1",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -292,8 +445,10 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
+      "pinned_sha256": "eaa3b2dc0d3e480cc7b544e4c422e039527c5fb3d876810a68d4377f6d2fb3fe",
+      "hosts": [
+        "beyond-hd.me"
+      ],
       "health": {
         "score": 0.5,
         "last_ok": null,
@@ -302,19 +457,19 @@
         "rows": null,
         "consecutive_failures": 0
       },
-      "enabled": false,
-      "notes": "✔ qbt 5.1.4 / Python 3.14.x Private tracker, requires login/cookies | unreachable"
+      "enabled": true,
+      "notes": "✔️ qbt 5.x / Python 3.12+ Private tracker, requires API key + RSS key"
     },
     {
       "id": "bitsearch",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/bitsearch.py",
       "source": "wiki",
-      "site": "Bit Search",
+      "site": "🌐 Bit Search",
       "site_url": "https://bitsearch.to",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.1",
-      "last_update": "2024-04-13",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -335,18 +490,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.x / Python 3.9.x"
     },
     {
       "id": "bt4gprx",
       "url": "https://raw.githubusercontent.com/TuckerWarlock/qbittorrent-search-plugins/main/bt4gprx.com/bt4gprx.py",
       "source": "wiki",
-      "site": "bt4gprx",
+      "site": "🌐 bt4gprx",
       "site_url": "https://bt4gprx.com/",
       "author": "TuckerWarlock",
       "repo": "https://github.com/TuckerWarlock/qbittorrent-search-plugins",
       "version": "2.0",
-      "last_update": "2023-08-27",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "warn",
       "private": false,
@@ -368,18 +523,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.5.x / Python 3.10.x ❗ Working when DDOS Cloudflare protection is disabled"
+      "notes": "✔️ qbt 4.5.x / Python 3.10.x ❗ Working when DDOS Cloudflare protection is disabled"
     },
     {
       "id": "btdig",
       "url": "https://raw.githubusercontent.com/galaris/BTDigg-qBittorrent-plugin/main/btdig.py",
       "source": "wiki",
-      "site": "btdig",
+      "site": "🌐 btdig",
       "site_url": "https://www.btdig.com",
       "author": "galaris",
       "repo": "https://github.com/galaris/BTDigg-qBittorrent-plugin",
       "version": "1.1",
-      "last_update": "2024-07-24",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -400,18 +555,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.4 / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.4 / Python 3.9.x"
     },
     {
       "id": "c411",
       "url": "https://raw.githubusercontent.com/OptimusKoala/qbittorrent-c411-plugin/refs/heads/main/c411.py",
       "source": "wiki",
-      "site": "C411",
+      "site": "🌐 C411",
       "site_url": "https://c411.org/",
       "author": "OptimusKoala",
       "repo": "https://github.com/OptimusKoala/qbittorrent-c411-plugin",
       "version": "1.00",
-      "last_update": "2026-03-21",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -433,18 +588,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9+ Private tracker, requires API key"
+      "notes": "✔️ qbt 5.0.x / Python 3.9+ Private tracker, requires API key"
     },
     {
       "id": "calidadtorrent",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/calidadtorrent.py",
       "source": "wiki",
-      "site": "CalidadTorrent",
+      "site": "🌐 CalidadTorrent",
       "site_url": "https://calidadtorrent.com",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2024-11-24",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -465,18 +620,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.9.x"
     },
     {
       "id": "cloudtorrents",
       "url": "https://raw.githubusercontent.com/elazar/qbittorrent-search-plugins/refs/heads/add-cloudtorrents-plugin/nova3/engines/cloudtorrents.py",
       "source": "wiki",
-      "site": "CloudTorrents",
+      "site": "🌐 CloudTorrents",
       "site_url": "https://cloudtorrents.com",
       "author": "elazar",
       "repo": "https://github.com/elazar",
       "version": "1.0",
-      "last_update": "2024-12-31",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -498,7 +653,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.3 / Python 3.9.0"
+      "notes": "✔️ qbt 5.0.3 / Python 3.9.0"
     },
     {
       "id": "cpasbien",
@@ -509,7 +664,7 @@
       "author": "MarcBresson",
       "repo": "https://github.com/MarcBresson/cpasbien",
       "version": "2.2",
-      "last_update": "2023-12-24",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -532,18 +687,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.x / Python 3.11.x"
+      "notes": "✔️ qbt 4.5.x / Python 3.11.x"
     },
     {
       "id": "danishbytes",
       "url": "https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/danishbytes.py",
       "source": "wiki",
-      "site": "DanishBytes",
+      "site": "🌐 DanishBytes",
       "site_url": "https://danishbytes.club",
       "author": "444995",
       "repo": "https://github.com/444995/qbit-search-plugins",
       "version": "1.50",
-      "last_update": "2024-07-22",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -566,7 +721,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt v4.6.5 / Python 3.11.1"
+      "notes": "✔️ qbt v4.6.5 / Python 3.11.1"
     },
     {
       "id": "darklibria",
@@ -577,7 +732,7 @@
       "author": "Bugsbringer",
       "repo": "https://github.com/bugsbringer/qbit-plugins",
       "version": "0.10",
-      "last_update": "2020-06-20",
+      "last_update": "",
       "license": "none",
       "wiki_status": "ok",
       "private": false,
@@ -598,18 +753,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.2.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.2.x / Python 3.5.0"
     },
     {
       "id": "divxtotal",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/divxtotal.py",
       "source": "wiki",
-      "site": "divxtotal",
+      "site": "🌐 divxtotal",
       "site_url": "https://divxtotal.wtf/",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2024-11-07",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -630,18 +785,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.9.x"
     },
     {
       "id": "dmhy",
-      "url": "https://raw.githubusercontent.com/diazchika/dmhy/main/dmhy.py",
+      "url": "https://raw.githubusercontent.com/ZH1637/dmhy/main/dmhy.py",
       "source": "wiki",
-      "site": "DMHY",
-      "site_url": "https://share.dmhy.org/",
-      "author": "dchika",
-      "repo": "https://github.com/diazchika/dmhy",
+      "site": "🌐 DMHY",
+      "site_url": "https://share.dmhy.org",
+      "author": "ZH",
+      "repo": "https://github.com/ZH1637/dmhy",
       "version": "1.0",
-      "last_update": "2024-07-08",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -649,9 +804,10 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "f946209618a8cbe8cda9c0498e8bc3cfe04221d4010b578ae39f84232ab34576",
+      "pinned_sha256": "c09c07139f12d31d0b6d26bc62d2943ef8188cbe0451a3b433a697a7e9967bbe",
       "hosts": [
-        "dmhy.org"
+        "dl.dmhy.org",
+        "share.dmhy.org"
       ],
       "health": {
         "score": 0.5,
@@ -662,7 +818,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.x / Python >= 3.7"
+      "notes": "✔️ qbt 4.6.x / Python 3.10.0"
     },
     {
       "id": "dodi_repacks",
@@ -673,7 +829,7 @@
       "author": "Bioux1",
       "repo": "https://github.com/Bioux1/qbtSearchPlugins",
       "version": "1.1",
-      "last_update": "2025-05-01",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -695,28 +851,28 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.1.0 / Python 3.13.3"
+      "notes": "✔️ qbt 5.1.0 / Python 3.13.3"
     },
     {
       "id": "dontorrent",
-      "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/dontorrent.py",
+      "url": "https://raw.githubusercontent.com/dangar16/dontorrent-plugin/main/dontorrent.py",
       "source": "wiki",
-      "site": "dontorrent",
-      "site_url": "https://dontorrent.phd",
-      "author": "BurningMop",
-      "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
+      "site": "Dontorrent",
+      "site_url": "https://dontorrent.prof",
+      "author": "dangar16",
+      "repo": "https://github.com/dangar16/dontorrent-plugin",
       "version": "1.0",
-      "last_update": "2024-11-07",
-      "license": "MIT",
+      "last_update": "",
+      "license": "unknown",
       "wiki_status": "ok",
       "private": false,
       "categories": [
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "f9a0ada328c01598f00d34a30b6447a9fdf86810c870b2cbcc65e99098857ae2",
+      "pinned_sha256": "09bcbf582ce55c54d3605e711a2ba7456e71c9f27db7ec258280b187c4dcec21",
       "hosts": [
-        "dontorrent.phd"
+        "dontorrent.prof"
       ],
       "health": {
         "score": 0.5,
@@ -727,7 +883,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.5 / Python 3.9.7"
     },
     {
       "id": "elitetorrent",
@@ -738,7 +894,7 @@
       "author": "iordic",
       "repo": "https://github.com/iordic/qbittorrent-search-plugins",
       "version": "1.5",
-      "last_update": "2024-09-21",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -759,18 +915,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.7 / Python 3.9.5"
+      "notes": "✔️ qbt 4.6.7 / Python 3.9.5"
     },
     {
       "id": "esmeraldatorrent",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/esmeraldatorrent.py",
       "source": "wiki",
-      "site": "esmeraldatorrent",
+      "site": "🌐 esmeraldatorrent",
       "site_url": "https://esmeraldatorrent.com/",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2024-11-07",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -791,17 +947,17 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.9.x"
     },
     {
       "id": "eztv",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/eztv.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/eztv.py",
       "source": "official",
       "site": "eztv",
       "site_url": "https://eztvx.to/",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "1.23",
+      "version": "1.24",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -811,7 +967,7 @@
         "tv"
       ],
       "link_kind": "magnet",
-      "pinned_sha256": "69d456f547e1ed92d7b9ab530887e6badf8181902dafd9c1fd25e46a80c67fe8",
+      "pinned_sha256": "22a051ae9de6403a5735540c074b78d4eb247de9d6366ef896dc750b8c51c4bb",
       "hosts": [
         "eztvx.to"
       ],
@@ -830,12 +986,12 @@
       "id": "eztvx",
       "url": "https://raw.githubusercontent.com/DrPurp/eztvx-qbittorrent-plugin/main/eztvx.py",
       "source": "wiki",
-      "site": "EZTV",
+      "site": "🌐 EZTV",
       "site_url": "https://eztvx.to",
       "author": "DrPurp",
       "repo": "https://github.com/DrPurp/eztvx-qbittorrent-plugin",
       "version": "2.00",
-      "last_update": "2026-04-18",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -857,18 +1013,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.x / Python 3.x — Uses official EZTV JSON API"
+      "notes": "✔️ qbt 5.x / Python 3.x — Uses official EZTV JSON API"
     },
     {
       "id": "filelist",
       "url": "https://raw.githubusercontent.com/RaresPNet/filelist_search_plugin/main/filelist.py",
       "source": "wiki",
-      "site": "FileList",
+      "site": "🌐 FileList",
       "site_url": "https://filelist.io",
       "author": "RaresPNet",
       "repo": "https://github.com/RaresPNet/filelist_search_plugin",
       "version": "1.2",
-      "last_update": "2026-03-25",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -889,18 +1045,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.1.x / Python 3.x"
+      "notes": "✔️ qbt 5.1.x / Python 3.x"
     },
     {
       "id": "fitgirl_repacks",
-      "url": "https://raw.githubusercontent.com/Bioux1/qbtSearchPlugins/main/fitgirl_repacks.py",
+      "url": "https://raw.githubusercontent.com/afalvarezsite/qbtFitGirl-search/main/fitgirl_repacks.py",
       "source": "wiki",
       "site": "FitGirl Repacks",
       "site_url": "https://fitgirl-repacks.site/",
-      "author": "Bioux1",
-      "repo": "https://github.com/Bioux1/qbtSearchPlugins",
-      "version": "1.1",
-      "last_update": "2025-05-01",
+      "author": "afalvarezsite",
+      "repo": "https://github.com/afalvarezsite/qbtFitGirl-search",
+      "version": "3.5",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -908,10 +1064,14 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "3285f800eac78beb6bec8ad0503d34966abcea36ecbf802048e87a46b6965bd2",
+      "pinned_sha256": "63c365da7d91bc45f0a86fe71f99b9b3f965be64b893ebb40378d977520fdb26",
       "hosts": [
+        "exodus.desync.com",
         "fitgirl-repacks.site",
-        "hydralinks.cloud"
+        "open.stealth.si",
+        "tracker.dler.org",
+        "tracker.opentrackr.org",
+        "tracker.torrent.eu.org"
       ],
       "health": {
         "score": 0.5,
@@ -921,8 +1081,8 @@
         "rows": null,
         "consecutive_failures": 0
       },
-      "enabled": true,
-      "notes": "✔ qbt 5.1.0 / Python 3.13.3"
+      "enabled": false,
+      "notes": "✔️ qbt 4.1.0+ / Python 3.7+ | static scan: [deny] denied-import:35 socket"
     },
     {
       "id": "gazellegames",
@@ -933,7 +1093,7 @@
       "author": "Ooggle",
       "repo": "https://github.com/Ooggle/qbittorrent-search-plugins",
       "version": "1.30",
-      "last_update": "2022-10-07",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -954,7 +1114,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.4.x / Python 3.9+"
+      "notes": "✔️ qbt 4.4.x / Python 3.9+"
     },
     {
       "id": "glotorrents",
@@ -965,7 +1125,7 @@
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.5",
-      "last_update": "2022-07-28",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -986,18 +1146,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.5 / Python 3.8.5"
+      "notes": "✔️ qbt 4.3.5 / Python 3.8.5"
     },
     {
       "id": "goggames",
       "url": "https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/goggames.py",
       "source": "wiki",
-      "site": "Gog-games",
+      "site": "🌐 Gog-games",
       "site_url": "https://gog-games.to",
       "author": "tolotp",
       "repo": "https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda",
       "version": "1.0",
-      "last_update": "2026-03-10",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "warn",
       "private": false,
@@ -1018,7 +1178,39 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.5.x+ / Python 3.9.x+ ❗ Pls read this INFO"
+      "notes": "✔️ qbt 4.5.x / Python 3.9.x ❗ Pls read this INFO"
+    },
+    {
+      "id": "internetarchive",
+      "url": "https://raw.githubusercontent.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin/main/internetarchive.py",
+      "source": "wiki",
+      "site": "Internet Archive",
+      "site_url": "https://archive.org",
+      "author": "OyunErbabi",
+      "repo": "https://github.com/OyunErbabi/qBittorrent-Internet-Archive-Search-Plugin",
+      "version": "1.1",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": false,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "3e1963078cdaf5f8719113421571cc47940ba271dd8f0b7fdd96d828cfca328d",
+      "hosts": [
+        "archive.org"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": true,
+      "notes": "✔️ qbt 5.0.4 / Python 3.12 Only items with an archive.org torrent; seeds/leechers not available"
     },
     {
       "id": "iptorrents",
@@ -1029,7 +1221,7 @@
       "author": "txtsd (qB-IPT)",
       "repo": "https://github.com/txtsd/qB-IPT",
       "version": "1.01",
-      "last_update": "2019-10-22",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -1050,17 +1242,17 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.1.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.1.x / Python 3.5.0"
     },
     {
       "id": "jackett",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/jackett.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/jackett.py",
       "source": "official",
       "site": "jackett",
       "site_url": "",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "4.10",
+      "version": "4.14",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -1077,7 +1269,7 @@
         "tv"
       ],
       "link_kind": "magnet",
-      "pinned_sha256": "9718e87a1e29f8bc16effaf89413db9c57e3f6436440a9fd46c7de3ad1af9720",
+      "pinned_sha256": "650b6d24b68e75a2b1a17db5b620f949809a5201e6823b388f7069fe6ca68d66",
       "hosts": [
         "127.0.0.1",
         "github.com"
@@ -1094,6 +1286,86 @@
       "notes": "Adapter for a self-hosted Jackett/Torznab instance."
     },
     {
+      "id": "jackettdedup",
+      "url": "https://raw.githubusercontent.com/arihan-1560795/jackettdedup/main/jackettdedup.py",
+      "source": "wiki",
+      "site": "jackettdedup",
+      "site_url": "https://github.com/arihan-1560795/jackettdedup",
+      "author": "arihan-1560795",
+      "repo": "https://github.com/arihan-1560795/jackettdedup",
+      "version": "2.12",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": false,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "8eacb1cb7682e8aa443fb227faae10a2b21a4d62a0f7d58957b1d76d0175dfd5",
+      "hosts": [
+        "127.0.0.1",
+        "192.168.1.10",
+        "github.com",
+        "torznab.com",
+        "tr.example"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": true,
+      "notes": "✔️ qbt 5.1.x / Python 3.9+ Needs Jackett. Replaces the official Jackett plugin."
+    },
+    {
+      "id": "jackettless",
+      "url": "https://raw.githubusercontent.com/gusperroni/jackettless/main/jackettless.py",
+      "source": "wiki",
+      "site": "Jackettless",
+      "site_url": "https://github.com/gusperroni/jackettless",
+      "author": "gusperroni",
+      "repo": "https://github.com/gusperroni/jackettless",
+      "version": "1.10",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": false,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "e24f3b74623ca58d529c5700dd2b61158cf83e28acdf33550805b4d215f1ec57",
+      "hosts": [
+        "api.github.com",
+        "github.com",
+        "open.demonii.com",
+        "open.stealth.si",
+        "raw.githubusercontent.com",
+        "tracker.corpscorp.online",
+        "tracker.opentrackr.org",
+        "tracker.qu.ax",
+        "tracker.srv00.com",
+        "tracker.theoks.net",
+        "tracker.torrent.eu.org",
+        "vito-tracker.duckdns.org",
+        "vito-tracker.space"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": false,
+      "notes": "✔️ qbt 5.3.x / Python 3.9+ Runs Jackett's indexer definitions directly, without a Jackett server. | static scan: [deny] denied-import:46 socket"
+    },
+    {
       "id": "kickasstorrents",
       "url": "https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/kickasstorrents.py",
       "source": "wiki",
@@ -1102,7 +1374,7 @@
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2022-07-28",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -1123,7 +1395,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.8.5"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5"
     },
     {
       "id": "kinozal",
@@ -1134,7 +1406,7 @@
       "author": "imDMG",
       "repo": "https://github.com/imDMG/qBt_SE",
       "version": "2.20",
-      "last_update": "2025-11-20",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": true,
@@ -1155,18 +1427,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:11 socket"
+      "notes": "✔️ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:11 socket"
     },
     {
       "id": "latteam",
       "url": "https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/latteam.py",
       "source": "wiki",
-      "site": "Lat-Team",
+      "site": "🌐 Lat-Team",
       "site_url": "https://lat-team.com/",
       "author": "tolotp",
       "repo": "https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda",
       "version": "1.0",
-      "last_update": "2026-03-06",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "warn",
       "private": true,
@@ -1187,17 +1459,17 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.5.x+ / Python 3.9.x+ ❗ Pls read the guide"
+      "notes": "✔️ qbt 4.5.x / Python 3.9.x ❗ Pls read the guide"
     },
     {
       "id": "limetorrents",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/limetorrents.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/limetorrents.py",
       "source": "official",
       "site": "limetorrents",
       "site_url": "https://www.limetorrents.lol",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "4.14",
+      "version": "4.15",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -1212,7 +1484,7 @@
         "tv"
       ],
       "link_kind": "needs_dl",
-      "pinned_sha256": "b620d1db20136fafc6041029feb8493841550ee6afac9990f79ed07b070ce4d4",
+      "pinned_sha256": "aca3fbc4956970474a66295f5e61f02532bcdf5399ae97c144bf826a7c8fddce",
       "hosts": [
         "www.limetorrents.lol"
       ],
@@ -1231,12 +1503,12 @@
       "id": "linuxtracker",
       "url": "https://raw.githubusercontent.com/MadeOfMagicAndWires/qBit-plugins/6074a7cccb90dfd5c81b7eaddd3138adec7f3377/engines/linuxtracker.py",
       "source": "wiki",
-      "site": "Linux Tracker",
+      "site": "🌐 Linux Tracker",
       "site_url": "http://linuxtracker.org",
       "author": "Made Of Magic And Wires",
       "repo": "https://github.com/MadeOfMagicAndWires/qBit-plugins",
       "version": "1.00",
-      "last_update": "2017-04-12",
+      "last_update": "",
       "license": "none",
       "wiki_status": "ok",
       "private": false,
@@ -1257,7 +1529,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.1.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.1.x / Python 3.5.0"
     },
     {
       "id": "lostfilm",
@@ -1268,7 +1540,7 @@
       "author": "Bugsbringer",
       "repo": "https://github.com/bugsbringer/qbit-plugins",
       "version": "0.14",
-      "last_update": "2020-06-13",
+      "last_update": "",
       "license": "none",
       "wiki_status": "ok",
       "private": true,
@@ -1289,18 +1561,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.2.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.2.x / Python 3.5.0"
     },
     {
       "id": "magnetdl",
-      "url": "https://Scare.ca/dl/qBittorrent/magnetdl.py",
+      "url": "https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/magnetdl.py",
       "source": "wiki",
-      "site": "MagnetDL with categories",
+      "site": "MagnetDL",
       "site_url": "http://www.magnetdl.com/",
-      "author": "Scare!",
-      "repo": "https://Scare.ca/dl/qBittorrent/",
-      "version": "2.0",
-      "last_update": "2022-09-08",
+      "author": "Ni Ndogo",
+      "repo": "https://github.com/nindogo/qbtSearchScripts",
+      "version": "1.3",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1308,8 +1580,10 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
+      "pinned_sha256": "e87857e3c48a9bc71583d9d68378cb52da6c685c89fa3ea41d47e3370f6bdb7b",
+      "hosts": [
+        "www.magnetdl.com"
+      ],
       "health": {
         "score": 0.5,
         "last_ok": null,
@@ -1319,18 +1593,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.4.4 / Python 3.8.10 | unreachable"
+      "notes": "✔️ qbt 4.0.x / Python 3.5.0"
     },
     {
       "id": "maxitorrent",
       "url": "https://raw.githubusercontent.com/joseeloren/search-plugins/master/nova3/engines/maxitorrent.py",
       "source": "wiki",
-      "site": "MaxiTorrent",
+      "site": "🌐 MaxiTorrent",
       "site_url": "https://atomixhq.com",
       "author": "joseeloren",
       "repo": "https://github.com/joseeloren/qbittorrent-search-plugins",
       "version": "1.25",
-      "last_update": "2021-04-16",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1351,7 +1625,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.3.x / Python 3.5.0"
     },
     {
       "id": "mejortorrent",
@@ -1362,7 +1636,7 @@
       "author": "iordic",
       "repo": "https://github.com/iordic/qbittorrent-search-plugins",
       "version": "1.0",
-      "last_update": "2024-09-27",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1383,18 +1657,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.7 / Python 3.9.5"
+      "notes": "✔️ qbt 4.6.7 / Python 3.9.5"
     },
     {
       "id": "mikan",
       "url": "https://raw.githubusercontent.com/Cycloctane/qBittorrent-plugins/master/engines/mikan.py",
       "source": "wiki",
-      "site": "Mikan Project",
+      "site": "🌐 Mikan Project",
       "site_url": "https://mikanime.tv",
       "author": "Cycloctane",
       "repo": "https://github.com/Cycloctane/qBittorrent-plugins",
       "version": "0.4",
-      "last_update": "2025-05-08",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1415,7 +1689,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.5.x / Python 3.9.x"
     },
     {
       "id": "mikanani",
@@ -1426,7 +1700,7 @@
       "author": "Yun",
       "repo": "https://github.com/Cc050511/qBit-search-plugins",
       "version": "1.2",
-      "last_update": "2024-02-11",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1447,18 +1721,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.2 / Python 3.10"
+      "notes": "✔️ qbt 4.5.2 / Python 3.10"
     },
     {
       "id": "milkie",
       "url": "https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/milkie.py",
       "source": "wiki",
-      "site": "Milkie",
+      "site": "🌐 Milkie",
       "site_url": "https://milkie.cc",
       "author": "tolotp",
       "repo": "https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda",
       "version": "1.0",
-      "last_update": "2026-03-10",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "warn",
       "private": true,
@@ -1479,18 +1753,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.5.x+ / Python 3.9.x+ ❗ Pls read the guide"
+      "notes": "✔️ qbt 4.5.x / Python 3.9.x ❗ Pls read the guide"
     },
     {
       "id": "mypornclub",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/mypornclub.py",
       "source": "wiki",
-      "site": "My Porn Club",
+      "site": "🌐 My Porn Club",
       "site_url": "https://myporn.club",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.1",
-      "last_update": "2024-11-09",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -1512,18 +1786,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.x / Python 3.9.x"
     },
     {
       "id": "naranjatorrent",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/naranjatorrent.py",
       "source": "wiki",
-      "site": "naranjatorrent",
+      "site": "🌐 naranjatorrent",
       "site_url": "https://naranjatorrent.com/",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2024-11-07",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -1544,7 +1818,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.9.x"
     },
     {
       "id": "ncore",
@@ -1555,7 +1829,7 @@
       "author": "darktohka",
       "repo": "https://github.com/darktohka/qbittorrent-plugins",
       "version": "1.3",
-      "last_update": "2021-02-16",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -1577,7 +1851,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.1.x / Python 3.6+"
+      "notes": "✔️ qbt 4.1.x / Python 3.6+"
     },
     {
       "id": "nekobt",
@@ -1588,7 +1862,7 @@
       "author": "tolotp",
       "repo": "https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda",
       "version": "1.0",
-      "last_update": "2026-03-06",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -1609,7 +1883,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.x+ / Python 3.9.x+"
+      "notes": "✔️ qbt 4.5.x / Python 3.9.x"
     },
     {
       "id": "nnmclub",
@@ -1620,7 +1894,7 @@
       "author": "imDMG",
       "repo": "https://github.com/imDMG/qBt_SE",
       "version": "2.22",
-      "last_update": "2025-11-20",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": true,
@@ -1642,7 +1916,7 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:10 socket"
+      "notes": "✔️ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:10 socket"
     },
     {
       "id": "nyaa",
@@ -1653,7 +1927,7 @@
       "author": "phuongtail tranminh",
       "repo": "https://github.com/phuongtailtranminh/qBittorrent-Nyaa-Search-Plugin/",
       "version": "1.01",
-      "last_update": "2017-05-19",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1674,7 +1948,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.0.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.0.x / Python 3.5.0"
     },
     {
       "id": "nyaapantsu",
@@ -1685,7 +1959,7 @@
       "author": "Made Of Magic And Wires",
       "repo": "https://github.com/MadeOfMagicAndWires/qBit-plugins",
       "version": "1.3",
-      "last_update": "2021-01-02",
+      "last_update": "",
       "license": "none",
       "wiki_status": "ok",
       "private": false,
@@ -1706,7 +1980,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.0.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.0.x / Python 3.5.0"
     },
     {
       "id": "nyaasi",
@@ -1717,7 +1991,7 @@
       "author": "Made Of Magic And Wires",
       "repo": "https://github.com/MadeOfMagicAndWires/qBit-plugins",
       "version": "1.1",
-      "last_update": "2019-03-01",
+      "last_update": "",
       "license": "none",
       "wiki_status": "ok",
       "private": false,
@@ -1738,7 +2012,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.4.3.1 / Python 3.10.5"
+      "notes": "✔️ qbt 4.4.3.1 / Python 3.10.5"
     },
     {
       "id": "onlinefix",
@@ -1749,7 +2023,7 @@
       "author": "caiocinel",
       "repo": "https://github.com/caiocinel/onlinefix-qbittorrent-plugin",
       "version": "1.0",
-      "last_update": "2024-08-10",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -1771,56 +2045,26 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.5 / Python 3.12.4"
-    },
-    {
-      "id": "pantsu",
-      "url": "https://raw.githubusercontent.com/libellula/qbt-plugins/main/pantsu.py",
-      "source": "wiki",
-      "site": "Nyaa.Pantsu",
-      "site_url": "https://nyaa.pantsu.cat/",
-      "author": "4chenz",
-      "repo": "https://github.com/4chenz/pantsu-plugin/",
-      "version": "1.21",
-      "last_update": "2021-01-02",
-      "license": "unknown",
-      "wiki_status": "broken",
-      "private": false,
-      "categories": [
-        "all"
-      ],
-      "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
-      "health": {
-        "score": 0.5,
-        "last_ok": null,
-        "last_error": null,
-        "median_ms": null,
-        "rows": null,
-        "consecutive_failures": 0
-      },
-      "enabled": false,
-      "notes": "✔ qbt 4.0.x / Python 3.5.0 ✖ qbt 4.1.3 (intermittent failure) | unreachable"
+      "notes": "✔️ qbt 4.6.5 / Python 3.12.4"
     },
     {
       "id": "pediatorrent",
-      "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/pediatorrent.py",
+      "url": "https://raw.githubusercontent.com/dangar16/pediatorrent-plugin/refs/heads/main/pediatorrent.py",
       "source": "wiki",
-      "site": "PediaTorrent",
-      "site_url": "https://pediatorrent.com",
-      "author": "BurningMop",
-      "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
+      "site": "🌐 PediaTorrent",
+      "site_url": "https://pediatorrent.com/",
+      "author": "dangar16",
+      "repo": "https://github.com/dangar16/pediatorrent-plugin",
       "version": "1.0",
-      "last_update": "2024-11-24",
-      "license": "MIT",
+      "last_update": "",
+      "license": "unknown",
       "wiki_status": "ok",
       "private": false,
       "categories": [
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "33539ee6edd1733dee72cc6a474a6861edfb16a66d9a2008428d5757421fe327",
+      "pinned_sha256": "88099fa1203755c23646c2c1c2ccb19e5c4c51053b70a11aedcec1da258e9f50",
       "hosts": [
         "pediatorrent.com"
       ],
@@ -1833,17 +2077,17 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.5 / Python 3.x"
     },
     {
       "id": "piratebay",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/piratebay.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/piratebay.py",
       "source": "official",
       "site": "piratebay",
       "site_url": "https://thepiratebay.org",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "3.9",
+      "version": "3.10",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -1856,7 +2100,7 @@
         "software"
       ],
       "link_kind": "magnet",
-      "pinned_sha256": "362f0124700a38213dd4489626ae3e865c85c291b9ce7daa414281aadb797575",
+      "pinned_sha256": "b37f13d21ff5f22ff2154a497cd3ed2d727784024d09d393c1bead88e438dab5",
       "hosts": [
         "apibay.org",
         "exodus.desync.com",
@@ -1891,7 +2135,7 @@
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2022-07-28",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -1912,18 +2156,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.8.5"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5"
     },
     {
-      "id": "pornolab",
-      "url": "https://raw.githubusercontent.com/TainakaDrums/qbPornolab/master/pornolab.py",
+      "id": "prowlarr",
+      "url": "https://raw.githubusercontent.com/MANCrimSon/prowlarr-qbittorrent-plugin/main/prowlarr.py",
       "source": "wiki",
-      "site": "Pornolab",
-      "site_url": "https://pornolab.net/",
-      "author": "TainakaDrums",
-      "repo": "https://github.com/TainakaDrums/qbPornolab",
-      "version": "1.0",
-      "last_update": "2021-03-09",
+      "site": "Prowlarr",
+      "site_url": "https://github.com/Prowlarr/Prowlarr",
+      "author": "MANCrimSon",
+      "repo": "https://github.com/MANCrimSon/prowlarr-qbittorrent-plugin",
+      "version": "2.4",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -1931,8 +2175,11 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
+      "pinned_sha256": "cf2e32117255be1e783280eb5cec936d8698ac23cd591e69b6825db61fa8eab9",
+      "hosts": [
+        "127.0.0.1",
+        "wiki.servarr.com"
+      ],
       "health": {
         "score": 0.5,
         "last_ok": null,
@@ -1942,51 +2189,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.2.x / Python 3.5.0 | unreachable"
-    },
-    {
-      "id": "prowlarr",
-      "url": "https://raw.githubusercontent.com/swannie-eire/prowlarr-qbittorrent-plugins/main/prowlarr.py",
-      "source": "wiki",
-      "site": "Prowlarr",
-      "site_url": "https://github.com/Prowlarr/Prowlarr",
-      "author": "swannie-eire",
-      "repo": "https://github.com/swannie-eire/prowlarr-qbittorrent-plugins",
-      "version": "1.0",
-      "last_update": "2021-12-17",
-      "license": "unknown",
-      "wiki_status": "ok",
-      "private": true,
-      "categories": [
-        "all"
-      ],
-      "link_kind": "unknown",
-      "pinned_sha256": "6fd63129ad11f4d72dd41d1a28d2d459ff52c8ee656b98855edc7817959f2957",
-      "hosts": [
-        "127.0.0.1",
-        "github.com"
-      ],
-      "health": {
-        "score": 0.5,
-        "last_ok": null,
-        "last_error": null,
-        "median_ms": null,
-        "rows": null,
-        "consecutive_failures": 0
-      },
-      "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.+"
+      "notes": "✔️ qbt 4.x / 5.x / Python 3.10+ | static scan: [deny] denied-import:14 socket"
     },
     {
       "id": "redacted_ch",
       "url": "https://raw.githubusercontent.com/evyd13/search-plugins/master/nova3/engines/redacted_ch.py",
       "source": "wiki",
-      "site": "Redacted",
+      "site": "🌐 Redacted",
       "site_url": "https://redacted.ch",
       "author": "Evyd13",
       "repo": "https://github.com/evyd13/search-plugins",
       "version": "1.00",
-      "last_update": "2021-10-10",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -2007,18 +2221,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.10.x"
+      "notes": "✔️ qbt 4.3.x / Python 3.10.x"
     },
     {
       "id": "redetorrent",
       "url": "https://gist.githubusercontent.com/bebetoh/b5e1f4731462de9b837f5026617b1d4a/raw/e71d0020078d56d3f7e9a903ca7b4d44774e10f7/redetorrent.py",
       "source": "wiki",
-      "site": "Rede Torrent",
+      "site": "🌐 Rede Torrent",
       "site_url": "https://redetorrent.com",
       "author": "bebetoh",
       "repo": "https://github.com/bebetoh",
       "version": "1.0.0",
-      "last_update": "2026-04-05",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2039,7 +2253,7 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 5.1.x / Python 3.11.x"
+      "notes": "✔️ qbt 5.1.x / Python 3.11.x"
     },
     {
       "id": "rockbox",
@@ -2050,7 +2264,7 @@
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2021-06-17",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -2071,7 +2285,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.8.5"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5"
     },
     {
       "id": "rutor",
@@ -2082,7 +2296,7 @@
       "author": "imDMG",
       "repo": "https://github.com/imDMG/qBt_SE",
       "version": "1.17",
-      "last_update": "2025-11-20",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -2103,28 +2317,27 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:10 socket"
+      "notes": "✔️ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:10 socket"
     },
     {
       "id": "rutracker",
-      "url": "https://raw.githubusercontent.com/nbusseneau/qBittorrent-rutracker-plugin/master/rutracker.py",
+      "url": "https://raw.githubusercontent.com/imDMG/qBt_SE/master/engines/rutracker.py",
       "source": "wiki",
       "site": "RuTracker",
-      "site_url": "https://rutracker.org/",
-      "author": "nbusseneau",
-      "repo": "https://github.com/nbusseneau/qBittorrent-rutracker-plugin",
-      "version": "2.2.1",
-      "last_update": "2026-07-15",
-      "license": "unknown",
+      "site_url": "https://rutracker.org/forum/",
+      "author": "imDMG",
+      "repo": "https://github.com/imDMG/qBt_SE",
+      "version": "1.17",
+      "last_update": "",
+      "license": "MIT",
       "wiki_status": "ok",
       "private": true,
       "categories": [
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "bb8407c57a5c563effdab206a93e0df239a9f4d9ea32fd3c37cda6325876b1aa",
+      "pinned_sha256": "8b99542099ad1bd927a31d97b3f7a6b959695636f4713678da8a4f5343dc313b",
       "hosts": [
-        "rutracker.net",
         "rutracker.org"
       ],
       "health": {
@@ -2135,19 +2348,51 @@
         "rows": null,
         "consecutive_failures": 0
       },
+      "enabled": false,
+      "notes": "✔️ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:10 socket"
+    },
+    {
+      "id": "site_97d",
+      "url": "https://raw.githubusercontent.com/97Dhub/qbittorrent-97d-plugin/main/site_97d.py",
+      "source": "wiki",
+      "site": "🌐 97D",
+      "site_url": "https://97d.org",
+      "author": "97Dhub",
+      "repo": "https://github.com/97Dhub/qbittorrent-97d-plugin",
+      "version": "1.0",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": false,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "7b459847ed396d335151f954d8422b4bd36285ce85353871621e3d2e0deb2e54",
+      "hosts": [
+        "97d.org"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
       "enabled": true,
-      "notes": "✔ qbt 5.1.x / Python 3.10.x"
+      "notes": "✔️ qbt 4.x / 5.x / Python 3.x"
     },
     {
       "id": "sktorrent",
       "url": "https://raw.githubusercontent.com/Ashalda/sktorrent-qbt/refs/heads/main/sktorrent.py",
       "source": "wiki",
-      "site": "SkTorrent",
+      "site": "🌐 SkTorrent",
       "site_url": "https://sktorrent.eu",
       "author": "Ashalda",
       "repo": "https://github.com/Ashalda/sktorrent-qbt",
       "version": "1.1",
-      "last_update": "2025-12-27",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2168,18 +2413,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.1.x / Python 3.9.x WORKING WITHOUT LOGIN - EVERYTHING EXCEPT XXX AND SOFTWARE"
+      "notes": "✔️ qbt 5.1.x / Python 3.9.x"
     },
     {
       "id": "smallgames",
       "url": "https://raw.githubusercontent.com/hannsen/qbittorrent_search_plugins/master/smallgames.py",
       "source": "wiki",
-      "site": "small-games.info",
+      "site": "small-games",
       "site_url": "http://small-games.info/",
       "author": "hannsen",
       "repo": "https://github.com/hannsen/qbittorrent_search_plugins/",
       "version": "1.00",
-      "last_update": "2017-12-25",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2200,26 +2445,26 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.0.x / Python 3.5.0"
+      "notes": "✔️ qbt 4.0.x / Python 3.5.0"
     },
     {
       "id": "snowfl",
-      "url": "https://github.com/ChocoTonic/snowfl/releases/latest/download/snowfl.py",
+      "url": "https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/snowfl.py",
       "source": "wiki",
-      "site": "Snowfl",
-      "site_url": "https://snowfl.com",
-      "author": "ChocoTonic",
-      "repo": "https://github.com/ChocoTonic/snowfl",
-      "version": "2.1",
-      "last_update": "2026-06-29",
-      "license": "unknown",
+      "site": "🌐 Snowfl",
+      "site_url": "https://snowfl.com/",
+      "author": "LightDestory",
+      "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
+      "version": "1.3",
+      "last_update": "",
+      "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
       "categories": [
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "58e17e41590dd362cbee0f148f896b2b72bcaba619cfd5d9da3673dbe8c6942c",
+      "pinned_sha256": "04a1f767f03c18134ce193eabcda43f4c37c53d56ed06d67b4fc7627ca0eb710",
       "hosts": [
         "snowfl.com"
       ],
@@ -2232,17 +2477,17 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.2.x / Python 3.x"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5 **READ REPOSITORY NOTES**"
     },
     {
       "id": "solidtorrents",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/solidtorrents.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/solidtorrents.py",
       "source": "official",
       "site": "solidtorrents",
       "site_url": "https://solidtorrents.to",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "2.8",
+      "version": "2.9",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -2251,7 +2496,7 @@
         "all"
       ],
       "link_kind": "magnet",
-      "pinned_sha256": "13b133254b16bfb6290059f577bf84900dc7a4cf37fa8a068626328dcb585b73",
+      "pinned_sha256": "e10e039b02c675fbeae6503482f1fb12683bba1c39f5424e7c2729dc44d12a71",
       "hosts": [
         "solidtorrents.to"
       ],
@@ -2270,12 +2515,12 @@
       "id": "speedapp",
       "url": "https://raw.githubusercontent.com/miIiano/SpeedApp.io-qBittorent-search-plugin/main/speedapp.py",
       "source": "wiki",
-      "site": "SpeedApp.IO",
+      "site": "🌐 SpeedApp",
       "site_url": "https://speedapp.io",
       "author": "miIiano",
       "repo": "https://github.com/miIiano/SpeedApp.io-qBittorent-search-plugin",
       "version": "1.1",
-      "last_update": "2023-08-11",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -2296,18 +2541,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.x / Python 3.+"
+      "notes": "✔️ qbt 4.5.x / Python 3.+"
     },
     {
       "id": "subsplease",
       "url": "https://raw.githubusercontent.com/kli885/qBittorent-SubsPlease-Search-Plugin/main/subsplease.py",
       "source": "wiki",
-      "site": "SubsPlease.org",
+      "site": "🌐 SubsPlease",
       "site_url": "https://subsplease.org/",
       "author": "PlutoMonkey (kli885)",
       "repo": "https://github.com/kli885/qBittorent-SubsPlease-Search-Plugin",
       "version": "1.0",
-      "last_update": "2024-09-07",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2328,48 +2573,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.0 / Python 3.8.x"
-    },
-    {
-      "id": "sukebei",
-      "url": "https://raw.githubusercontent.com/libellula/qbt-plugins/main/sukebei.py",
-      "source": "wiki",
-      "site": "Sukebei.Pantsu",
-      "site_url": "https://sukebei.pantsu.cat/",
-      "author": "4chenz",
-      "repo": "https://github.com/4chenz/pantsu-plugin/",
-      "version": "1.21",
-      "last_update": "2021-01-02",
-      "license": "unknown",
-      "wiki_status": "broken",
-      "private": false,
-      "categories": [
-        "all"
-      ],
-      "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
-      "health": {
-        "score": 0.5,
-        "last_ok": null,
-        "last_error": null,
-        "median_ms": null,
-        "rows": null,
-        "consecutive_failures": 0
-      },
-      "enabled": false,
-      "notes": "✔ qbt 4.0.x / Python 3.5.0 ✖ qbt 4.1.3 (intermittent failure) | unreachable"
+      "notes": "✔️ qbt 4.5.0 / Python 3.8.x"
     },
     {
       "id": "sukebeisi",
-      "url": "https://github.com/vt-idiot/qBit-SukebeiNyaa-plugin/raw/master/engines/sukebeisi.py",
+      "url": "https://raw.githubusercontent.com/vt-idiot/qBit-SukebeiNyaa-plugin/master/engines/sukebeisi.py",
       "source": "wiki",
       "site": "Sukebei (Nyaa)",
       "site_url": "https://sukebei.nyaa.si",
       "author": "vt-idiot",
       "repo": "https://github.com/vt-idiot/qBit-SukebeiNyaa-plugin",
       "version": "1.11",
-      "last_update": "2022-06-21",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2390,18 +2605,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.4.3.1 / Python 3.10.5"
+      "notes": "✔️ qbt 4.4.3.1 / Python 3.10.5"
     },
     {
       "id": "tapochek",
       "url": "https://raw.githubusercontent.com/MjKey/qBT-SE/refs/heads/master/enigines/tapochek.py",
       "source": "wiki",
-      "site": "Tapochek",
+      "site": "🌐 Tapochek",
       "site_url": "https://tapochek.net/",
       "author": "MjKey",
       "repo": "https://github.com/MjKey/qBT-SE",
       "version": "1.1",
-      "last_update": "2025-08-13",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -2422,27 +2637,30 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:11 socket"
+      "notes": "✔️ qbt 4.2.x / Python 3.7+ | static scan: [deny] denied-import:11 socket"
     },
     {
       "id": "thepiratebay",
-      "url": "https://Scare.ca/dl/qBittorrent/thepiratebay.py",
+      "url": "https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/thepiratebay.py",
       "source": "wiki",
-      "site": "ThePirateBay with categories",
+      "site": "ThePirateBay",
       "site_url": "https://thepiratebay.org/",
-      "author": "Scare!",
-      "repo": "https://Scare.ca/dl/qBittorrent",
-      "version": "2.0",
-      "last_update": "2022-09-01",
-      "license": "unknown",
+      "author": "LightDestory",
+      "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
+      "version": "1.0",
+      "last_update": "",
+      "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
       "categories": [
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
+      "pinned_sha256": "0a8e83eeaf15aa65a714828d28ef9b6a99139c6e056298671d4a1d5c6a7437d5",
+      "hosts": [
+        "apibay.org",
+        "thepiratebay.org"
+      ],
       "health": {
         "score": 0.5,
         "last_ok": null,
@@ -2452,7 +2670,7 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.4.4 / Python 3.8.10 | unreachable"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5"
     },
     {
       "id": "therarbg",
@@ -2463,7 +2681,7 @@
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.3",
-      "last_update": "2024-10-20",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -2484,7 +2702,39 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.x / Python 3.9.x"
+    },
+    {
+      "id": "therarbg_api",
+      "url": "https://raw.githubusercontent.com/Sophist-UK/qbittorent_search_engines/refs/heads/main/therarbg_api.py",
+      "source": "wiki",
+      "site": "The RarBg via API",
+      "site_url": "https://therarbg.com",
+      "author": "Sophist-UK",
+      "repo": "https://github.com/Sophist-UK/qbittorent_search_engines",
+      "version": "1.0",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": false,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "b6208bd2c766645623536d2b09e07029a8a5fa8ac18fee0a4755e07d88c46f87",
+      "hosts": [
+        "therarbg.com"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": true,
+      "notes": "✔️ qbt 5.x.x / Python 3.13.x"
     },
     {
       "id": "tokyotoshokan",
@@ -2495,7 +2745,7 @@
       "author": "BrunoReX",
       "repo": "https://github.com/BrunoReX/qBittorrent-Search-Plugin-TokyoToshokan",
       "version": "2.3",
-      "last_update": "2018-03-18",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2516,18 +2766,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.0.x / Python 3.5.0 ❌qbt 4.6+ Will break the plugin system. #274 / #284"
+      "notes": "✔️ qbt 4.0.x / Python 3.5.0 ❌ qbt 4.6+ Will break the plugin system. #274 / #284"
     },
     {
       "id": "toloka_to",
       "url": "https://raw.githubusercontent.com/playday3008/qBittorrent-plugins/refs/heads/main/plugins/search/toloka_to.py",
       "source": "wiki",
-      "site": "Гуртом — торрент-толока",
+      "site": "🌐 Гуртом — торрент-толока",
       "site_url": "https://toloka.to/",
       "author": "PlayDay",
       "repo": "https://github.com/playday3008",
       "version": "1.01",
-      "last_update": "2025-12-19",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -2535,7 +2785,7 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "f35cacefb92ea17379c3a9703780327ded0fb302565a9983139717fed2a5ad85",
+      "pinned_sha256": "e2538de8fdc9a1bdb13f4627c46d1276ed2263e17d4a4e41bd8a198c9307a729",
       "hosts": [
         "toloka.to"
       ],
@@ -2548,18 +2798,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.1.x / Python 3.11+"
+      "notes": "✔️ qbt 5.1.x / Python 3.11+"
     },
     {
       "id": "tomadivx",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/tomadivx.py",
       "source": "wiki",
-      "site": "TomaDivx",
+      "site": "🌐 TomaDivx",
       "site_url": "https://tomadivx.net/",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.1",
-      "last_update": "2024-11-07",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -2580,17 +2830,17 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.9.x"
     },
     {
       "id": "torlock",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/torlock.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/torlock.py",
       "source": "official",
       "site": "torlock",
       "site_url": "https://www.torlock.com",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "2.29",
+      "version": "2.31",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -2607,7 +2857,7 @@
         "tv"
       ],
       "link_kind": "torrent_url",
-      "pinned_sha256": "6dc6bf81e5ccc22f497eba87dcfb89c4df5bd847f1c36351c40d9ea872f96181",
+      "pinned_sha256": "b848190656534a78a980cb925a14df0d61914ff769cb5c71973e04e527778477",
       "hosts": [
         "www.torlock.com"
       ],
@@ -2623,36 +2873,6 @@
       "notes": ""
     },
     {
-      "id": "torrenflix",
-      "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrenflix.py",
-      "source": "wiki",
-      "site": "Torrenflix",
-      "site_url": "https://torrenflix.com/",
-      "author": "BurningMop",
-      "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
-      "version": "1.0",
-      "last_update": "2024-11-23",
-      "license": "MIT",
-      "wiki_status": "ok",
-      "private": false,
-      "categories": [
-        "all"
-      ],
-      "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
-      "health": {
-        "score": 0.5,
-        "last_ok": null,
-        "last_error": null,
-        "median_ms": null,
-        "rows": null,
-        "consecutive_failures": 0
-      },
-      "enabled": false,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x | unreachable"
-    },
-    {
       "id": "torrent9",
       "url": "https://raw.githubusercontent.com/menegop/qbfrench/master/torrent9.py",
       "source": "wiki",
@@ -2661,7 +2881,7 @@
       "author": "menegop",
       "repo": "https://raw.githubusercontent.com/menegop/qbfrench",
       "version": "2.0",
-      "last_update": "2023-01-01",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2684,7 +2904,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.6 / Python 3.8"
+      "notes": "✔️ qbt 4.3.6 / Python 3.8"
     },
     {
       "id": "torrentclaw",
@@ -2695,7 +2915,7 @@
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2026-08-16",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -2726,27 +2946,29 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.x / Python 3.10+ Torznab aggregator (~10 sources). Free API key optional via TORRENTCLAW_API_KEY env var."
+      "notes": "✔️ qbt 4.x / Python 3.10+ Torznab aggregator. Free API key optional via TORRENTCLAW_API_KEY env var."
     },
     {
       "id": "torrentdownload",
-      "url": "https://Scare.ca/dl/qBittorrent/torrentdownload.py",
+      "url": "https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/torrentdownload.py",
       "source": "wiki",
-      "site": "TorrentDownload with categories",
-      "site_url": "https://torrentdownload.info/",
-      "author": "Scare!",
-      "repo": "https://Scare.ca/dl/qBittorrent/",
-      "version": "2.0",
-      "last_update": "2022-09-07",
-      "license": "unknown",
+      "site": "TorrentDownload",
+      "site_url": "https://www.torrentdownload.info",
+      "author": "LightDestory",
+      "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
+      "version": "1.0",
+      "last_update": "",
+      "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
       "categories": [
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
+      "pinned_sha256": "4f7f8b025c25d6a73d20a34befcc206421e7e74f6ff607a985bf2dc9bcef6aa7",
+      "hosts": [
+        "www.torrentdownload.info"
+      ],
       "health": {
         "score": 0.5,
         "last_ok": null,
@@ -2756,18 +2978,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.4.4 / Python 3.8.10 | unreachable"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5"
     },
     {
       "id": "torrentdownloads",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/torrentdownloads.py",
       "source": "wiki",
-      "site": "Torrent Downloads Pro",
+      "site": "🌐 Torrent Downloads Pro",
       "site_url": "https://torrentdownloads.pro",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.1",
-      "last_update": "2024-10-20",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -2788,18 +3010,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.x / Python 3.9.x"
     },
     {
       "id": "torrentgalaxy",
       "url": "https://raw.githubusercontent.com/nindogo/qbtSearchScripts/master/torrentgalaxy.py",
       "source": "wiki",
-      "site": "TorrentGalaxy",
+      "site": "🌐 TorrentGalaxy",
       "site_url": "https://torrentgalaxy.to",
       "author": "Ni Ndogo",
       "repo": "https://github.com/nindogo",
       "version": "0.08",
-      "last_update": "2024-11-09",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2820,18 +3042,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.1.6+ / Python 3.11.4"
+      "notes": "✔️ qbt 4.1.6+ / Python 3.11.4"
     },
     {
       "id": "torrentleech",
       "url": "https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/torrentleech.py",
       "source": "wiki",
-      "site": "TorrentLeech",
+      "site": "🌐 TorrentLeech",
       "site_url": "https://www.torrentleech.org",
       "author": "444995",
       "repo": "https://github.com/444995/qbit-search-plugins",
       "version": "1.00",
-      "last_update": "2024-08-06",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -2852,17 +3074,17 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt v4.6.5 / Python 3.11.1"
+      "notes": "✔️ qbt v4.6.5 / Python 3.11.1"
     },
     {
       "id": "torrentproject",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/torrentproject.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/torrentproject.py",
       "source": "official",
       "site": "torrentproject",
       "site_url": "https://torrentproject.com.se",
       "author": "qBittorrent",
       "repo": "https://github.com/qbittorrent/search-plugins",
-      "version": "1.91",
+      "version": "1.92",
       "last_update": "",
       "license": "GPL-2.0-or-later",
       "wiki_status": "ok",
@@ -2871,7 +3093,7 @@
         "all"
       ],
       "link_kind": "needs_dl",
-      "pinned_sha256": "f723ae655d13f6277280ee1bc2d0669f68a363342a83c665a6b4867d619a1aab",
+      "pinned_sha256": "64960bb8d7ebde829b55fdb5a669f96cb0694d8d49cc87aaf960f1f1dae793f0",
       "hosts": [
         "torrentproject.com.se"
       ],
@@ -2888,7 +3110,7 @@
     },
     {
       "id": "torrentscsv",
-      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/6ad16c1180caef498807e63a8c057e46a77626d0/nova3/engines/torrentscsv.py",
+      "url": "https://raw.githubusercontent.com/qbittorrent/search-plugins/fb0812976581f76c869b8b8b7d9c72ab57001778/nova3/engines/torrentscsv.py",
       "source": "official",
       "site": "torrentscsv",
       "site_url": "https://torrents-csv.com",
@@ -2929,15 +3151,48 @@
       "notes": ""
     },
     {
+      "id": "tr4ker",
+      "url": "https://raw.githubusercontent.com/Apologieze/qbittorrent-tr4ket-plugin/refs/heads/main/tr4ker.py",
+      "source": "wiki",
+      "site": "TR4KER",
+      "site_url": "https://tr4ker.net/",
+      "author": "Apologieze",
+      "repo": "https://github.com/Apologieze/qbittorrent-tr4ket-plugin",
+      "version": "1.00",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": true,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "6a3fb3d4f792429674e2d0ff4bd6d462e0ad8a9a6f0f129165f4e348936a268b",
+      "hosts": [
+        "torznab.com",
+        "tr4ker.net"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": true,
+      "notes": "✔️ qbt 5.x / Python 3.9+ Semi-private tracker, requires API key"
+    },
+    {
       "id": "traht",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/traht.py",
       "source": "wiki",
-      "site": "TrahT",
+      "site": "🌐 TrahT",
       "site_url": "https://traht.org",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2023-12-27",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -2958,7 +3213,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.6.x / Python 3.9.x"
+      "notes": "✔️ qbt 4.6.x / Python 3.9.x"
     },
     {
       "id": "tsukihime",
@@ -2969,7 +3224,7 @@
       "author": "dominc8",
       "repo": "https://github.com/dominc8/qbittorrent-tsukihime-search-plugin",
       "version": "1.0",
-      "last_update": "2026-08-02",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -2991,78 +3246,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 5.2.3 / Python 3.14.6"
-    },
-    {
-      "id": "uindex",
-      "url": "https://raw.githubusercontent.com/tolotp/qbittorrent-search-plugins-de-busqueda/refs/heads/main/Plugins/uindex.py",
-      "source": "wiki",
-      "site": "UIndex",
-      "site_url": "https://uindex.org/",
-      "author": "tolotp",
-      "repo": "https://github.com/tolotp/qbittorrent-search-plugins-de-busqueda",
-      "version": "1.0",
-      "last_update": "2026-03-05",
-      "license": "MIT",
-      "wiki_status": "ok",
-      "private": false,
-      "categories": [
-        "all"
-      ],
-      "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
-      "health": {
-        "score": 0.5,
-        "last_ok": null,
-        "last_error": null,
-        "median_ms": null,
-        "rows": null,
-        "consecutive_failures": 0
-      },
-      "enabled": false,
-      "notes": "✔ qbt 4.5.x+ / Python 3.9.x+ | unreachable"
-    },
-    {
-      "id": "uniondht",
-      "url": "https://raw.githubusercontent.com/msagca/qbittorrent-plugins/main/uniondht.py",
-      "source": "wiki",
-      "site": "UnionDHT",
-      "site_url": "http://uniondht.org/",
-      "author": "msagca",
-      "repo": "https://github.com/msagca/qbittorrent-plugins/",
-      "version": "1.2",
-      "last_update": "2024-10-09",
-      "license": "unknown",
-      "wiki_status": "ok",
-      "private": false,
-      "categories": [
-        "all"
-      ],
-      "link_kind": "unknown",
-      "pinned_sha256": null,
-      "hosts": [],
-      "health": {
-        "score": 0.5,
-        "last_ok": null,
-        "last_error": null,
-        "median_ms": null,
-        "rows": null,
-        "consecutive_failures": 0
-      },
-      "enabled": false,
-      "notes": "✔ qbt 5.0 / Python 3.12 | unreachable"
+      "notes": "✔️ qbt 5.2.3 / Python 3.14.6"
     },
     {
       "id": "unionfansub",
       "url": "https://gitlab.com/CrimsonKoba/qb-search-plugin/-/raw/master/unionfansub.py",
       "source": "wiki",
-      "site": "UnionFansub",
+      "site": "🌐 UnionFansub",
       "site_url": "https://torrent.unionfansub.com/",
       "author": "CrimsonKoba",
       "repo": "https://gitlab.com/CrimsonKoba/qb-search-plugin",
       "version": "1.2",
-      "last_update": "2024-01-05",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -3084,18 +3279,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.x / Python 3.+"
+      "notes": "✔️ qbt 4.5.x / Python 3.+"
     },
     {
       "id": "xxxclubto",
       "url": "https://raw.githubusercontent.com/BurningMop/qBittorrent-Search-Plugins/refs/heads/main/xxxclubto.py",
       "source": "wiki",
-      "site": "XXXClub",
+      "site": "🌐 XXXClub",
       "site_url": "https://xxxclub.to",
       "author": "BurningMop",
       "repo": "https://github.com/BurningMop/qBittorrent-Search-Plugins",
       "version": "1.3",
-      "last_update": "2024-10-29",
+      "last_update": "",
       "license": "MIT",
       "wiki_status": "ok",
       "private": false,
@@ -3116,18 +3311,50 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.0.x / Python 3.9.x"
+      "notes": "✔️ qbt 5.0.x / Python 3.9.x"
+    },
+    {
+      "id": "yemapt",
+      "url": "https://raw.githubusercontent.com/mustangpt/yemapt-qbittorrent-search-plugin/yemapt/yemapt.py",
+      "source": "wiki",
+      "site": "🌐 YemaPT",
+      "site_url": "https://www.yemapt.org/",
+      "author": "mustangpt",
+      "repo": "https://github.com/mustangpt/yemapt-qbittorrent-search-plugin",
+      "version": "1.0",
+      "last_update": "",
+      "license": "unknown",
+      "wiki_status": "ok",
+      "private": true,
+      "categories": [
+        "all"
+      ],
+      "link_kind": "unknown",
+      "pinned_sha256": "f473da86b534dbe508fb21701fbc7918e37b7e0145ee9ac0883d1dd15c52bd06",
+      "hosts": [
+        "www.yemapt.org"
+      ],
+      "health": {
+        "score": 0.5,
+        "last_ok": null,
+        "last_error": null,
+        "median_ms": null,
+        "rows": null,
+        "consecutive_failures": 0
+      },
+      "enabled": true,
+      "notes": "Python 3.9+ Requires a YemaPT API Auth Key. 中文安装说明"
     },
     {
       "id": "yggapi",
-      "url": "https://raw.githubusercontent.com/Laiteux/YggAPI-qBittorrent-Search-Plugin/main/yggapi.py",
+      "url": "https://raw.githubusercontent.com/Laiteux/YggAPI-qBittorrent-Search-Plugin/refs/heads/main/yggapi.py",
       "source": "wiki",
-      "site": "YggAPI",
+      "site": "🌐 YggAPI",
       "site_url": "https://yggapi.eu",
       "author": "Laiteux",
       "repo": "https://github.com/Laiteux/YggAPI-qBittorrent-Search-Plugin",
       "version": "1.1",
-      "last_update": "2025-01-31",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -3149,7 +3376,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.1.0+ / Python 3.6+"
+      "notes": "✔️ qbt 4.1.0+ / Python 3.6+"
     },
     {
       "id": "yggtorrent",
@@ -3160,7 +3387,7 @@
       "author": "CravateRouge",
       "repo": "https://github.com/CravateRouge/qBittorrentSearchPlugins",
       "version": "1.0",
-      "last_update": "2019-11-25",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "warn",
       "private": true,
@@ -3187,12 +3414,12 @@
       "id": "yggtracker",
       "url": "https://raw.githubusercontent.com/YGGverse/qbittorrent-yggtracker-search-plugin/main/yggtracker.py",
       "source": "wiki",
-      "site": "YGGtracker",
+      "site": "🔍 YGGtracker",
       "site_url": "https://github.com/YGGverse/YGGtracker",
       "author": "YGGverse",
       "repo": "https://github.com/YGGverse/qbittorrent-yggtracker-search-plugin",
       "version": "1.1.0",
-      "last_update": "2023-10-19",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -3214,18 +3441,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.5.1 / v5.0.0alpha1 / Python 3.11.4 Requires Yggdrasil connection"
+      "notes": "✔️ qbt 4.5.1 / v5.0.0alpha1 / Python 3.11.4 Requires Yggdrasil connection"
     },
     {
       "id": "yourbittorrent",
       "url": "https://raw.githubusercontent.com/LightDestory/qBittorrent-Search-Plugins/master/src/engines/yourbittorrent.py",
       "source": "wiki",
-      "site": "YourBittorrent",
+      "site": "🌐 YourBittorrent",
       "site_url": "https://yourbittorrent.com/",
       "author": "LightDestory",
       "repo": "https://github.com/LightDestory/qBittorrent-Search-Plugins",
       "version": "1.0",
-      "last_update": "2021-06-17",
+      "last_update": "",
       "license": "GPL-3.0",
       "wiki_status": "ok",
       "private": false,
@@ -3246,18 +3473,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 4.3.x / Python 3.8.5"
+      "notes": "✔️ qbt 4.3.x / Python 3.8.5"
     },
     {
       "id": "yts",
       "url": "https://codeberg.org/lazulyra/qbit-plugins/raw/branch/main/yts/yts.py",
       "source": "wiki",
       "site": "YTS",
-      "site_url": "https://yts.bz/",
+      "site_url": "https://yts.pw/",
       "author": "lazulyra",
       "repo": "https://codeberg.org/lazulyra/qbit-plugins",
       "version": "1.6",
-      "last_update": "2025-11-25",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -3265,9 +3492,9 @@
         "all"
       ],
       "link_kind": "unknown",
-      "pinned_sha256": "cb066319b5f6092621b21debc4303d937bacd2bdaef643f1740a516145cbfb9e",
+      "pinned_sha256": "9b0670d99f791d8021858b94baa9546daa56f1132fce802ca2286bf16b1b9308",
       "hosts": [
-        "yts.bz"
+        "yts.pw"
       ],
       "health": {
         "score": 0.5,
@@ -3278,18 +3505,18 @@
         "consecutive_failures": 0
       },
       "enabled": false,
-      "notes": "✔ qbt 4.6.2 / Python 3.12.0"
+      "notes": "✔️ qbt 4.6.2 / Python 3.12.0"
     },
     {
       "id": "zamundarip",
       "url": "https://raw.githubusercontent.com/codeobfuscation/qBittorrent-ZamundaRIP-plugin/main/zamundarip.py",
       "source": "wiki",
-      "site": "Zamunda.RIP",
+      "site": "🌐 Zamunda.RIP",
       "site_url": "https://zamunda.rip",
       "author": "Necrosis",
       "repo": "https://github.com/codeobfuscation/qBittorrent-ZamundaRIP-plugin",
       "version": "1.0",
-      "last_update": "2026-05-22",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": true,
@@ -3310,18 +3537,18 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt 5.1.x / Python 3.9+"
+      "notes": "✔️ qbt 5.1.x / Python 3.9+"
     },
     {
       "id": "zooqle",
       "url": "https://raw.githubusercontent.com/444995/qbit-search-plugins/main/engines/zooqle.py",
       "source": "wiki",
-      "site": "Zooqle",
+      "site": "🌐 Zooqle",
       "site_url": "https://zooqle.skin",
       "author": "444995",
       "repo": "https://github.com/444995/qbit-search-plugins",
       "version": "1.10",
-      "last_update": "2024-08-07",
+      "last_update": "",
       "license": "unknown",
       "wiki_status": "ok",
       "private": false,
@@ -3342,7 +3569,7 @@
         "consecutive_failures": 0
       },
       "enabled": true,
-      "notes": "✔ qbt v4.6.5 / Python 3.11.1"
+      "notes": "✔️ qbt v4.6.5 / Python 3.11.1"
     }
   ]
 }
