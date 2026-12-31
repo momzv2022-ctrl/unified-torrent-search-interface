@@ -1,5 +1,5 @@
 {
   "key_id": "ci-2026-09",
   "algorithm": "ed25519",
-  "signature": "uoDQmJLYxrNyVlFxf9torlrMLbEggcD7oYyaOqPBkq+fbiUdHGm3Uzo2HGY+6/Py894i2FoWpPbsbT+oTZzNCA=="
+  "signature": "eLrgVfjzPY/W5JY5qKOP0NShGn8F8VPZ9lkVVION0/4CUK6o5oxyTZQQhSHNFQ9py8eWdl3pR5PfZ44mVs7XBQ=="
 }
